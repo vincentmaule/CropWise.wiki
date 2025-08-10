@@ -1,1 +1,0 @@
-This is the Project Plan for CropWise.
