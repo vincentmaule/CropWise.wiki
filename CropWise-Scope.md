@@ -1,1 +1,0 @@
-The Full Scope of the Project.
